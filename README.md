@@ -10,7 +10,7 @@ AVRORA is an independently developed software ecosystem exploring secure, resour
 | --- | --- | --- |
 | AVRORA AI AGENT | Autonomous software engineering, multi-agent orchestration, model management and persistent memory | Integration and testing |
 | AVRORA AI SHORTS | AI-assisted video analysis, editing, subtitles and multilingual narration | Functional prototypes and Windows qualification |
-| AVRORA MULTIMEDIA PLAYER | Multimedia playback and integrated security monitoring | User acceptance and defect resolution |
+| [AVRORA MULTIMEDIA PLAYER](multimedia-player/README.md) | Multimedia playback and integrated security monitoring | User acceptance and defect resolution |
 | AVRORA AI ENGINE | AI inference and heterogeneous computing | Research and development |
 | AVRORA TERMINAL | Trading analytics and automation | Research and development |
 | AVRORA AI CINEMA | AI-assisted long-form cinematic production | Research |
