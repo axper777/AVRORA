@@ -6,6 +6,56 @@
 
 > **Development preview** — V34 FIX22_21. This is a public presentation, not a software release. The screenshots were captured from the actual Windows application on 7 December 2026. Final user acceptance and security qualification remain in progress.
 
+## Screenshots / Скриншоты
+
+Реальные скриншоты Windows-сборки V34 FIX22_21 / Actual Windows application screenshots, 7 December 2026.
+
+### Музыкальный плеер и эквалайзер / Music & equalizer
+
+![Музыкальный плеер и эквалайзер / Music & equalizer](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131719.png)
+
+### Интернет-радио / Internet radio
+
+![Интернет-радио / Internet radio](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131730.png)
+
+### Видеоплеер / Video playback
+
+![Видеоплеер / Video playback](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131742.png)
+
+### Медиатека / Media library
+
+![Медиатека / Media library](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131753.png)
+
+### Загрузчик / Downloader
+
+![Загрузчик / Downloader](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131807.png)
+
+### AI-улучшение видео — интерфейс / AI video enhancement interface
+
+![AI-улучшение видео — интерфейс / AI video enhancement interface](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131818.png)
+
+### Визуальные эффекты / Visual effects
+
+![Визуальные эффекты / Visual effects](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131832.png)
+
+### Оформление Cosmic Glass / Cosmic Glass customization
+
+![Оформление Cosmic Glass / Cosmic Glass customization](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131845.png)
+
+### Общие настройки и диагностика / Settings & diagnostics
+
+![Общие настройки и диагностика / Settings & diagnostics](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131858.png)
+
+### AVRORA SECURITY — Defender
+
+![AVRORA SECURITY — Defender](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131920.png)
+
+### AVRORA SECURITY — журнал / Security journal
+
+![AVRORA SECURITY — журнал / Security journal](%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-12-07%20131942.png)
+
+---
+
 ## English
 
 AVRORA MULTIMEDIA PLAYER brings local music, video, internet radio and media organization together in one Windows desktop interface. The Cosmic Glass design combines a customizable space-themed background, translucent panels, adjustable colors and responsive playback controls.
